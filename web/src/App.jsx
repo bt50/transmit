@@ -149,7 +149,7 @@ export default function App() {
             <div className="send-editorial">
               <div className="corridor-tag">
                 <ShieldIcon size={14} />
-                <span>Wiremit USD Transfers · v1</span>
+                <span>Transmit USD Transfers · v1</span>
               </div>
 
               <h1 className="hero-title">
@@ -262,7 +262,7 @@ export default function App() {
 
       <footer className="site-footer">
         <div className="site-footer__inner">
-          <span>Transmit · Wiremit USD Transfers Service</span>
+          <span>Transmit · USD Transfers Service</span>
           <span>Fee schedule: 3% of amount (minimum USD 2.00) · Limits: USD 10.00 – 1,000.00</span>
         </div>
       </footer>

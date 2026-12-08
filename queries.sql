@@ -1,4 +1,4 @@
--- Wiremit Transfers Service - Reporting Queries (MySQL 8.0)
+-- Transmit Transfers Service - Reporting Queries (MySQL 8.0)
 -- Task 1: queries.sql
 
 -- (a) List PENDING transfers older than 1 hour, with customer and recipient names

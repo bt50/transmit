@@ -3,10 +3,10 @@ services:
     image: mysql:8.0
     restart: unless-stopped
     environment:
-      MYSQL_DATABASE: ${DB_NAME:-wiremit_transfers}
-      MYSQL_USER: ${DB_USER:-wiremit_user}
-      MYSQL_PASSWORD: ${DB_PASSWORD:-wiremit_dev_pass}
-      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-wiremit_root_dev_pass}
+      MYSQL_DATABASE: ${DB_NAME:-transmit_transfers}
+      MYSQL_USER: ${DB_USER:-transmit_user}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-transmit_dev_pass}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-transmit_root_dev_pass}
     ports:
       - "${DB_PORT:-3306}:3306"
     volumes:
@@ -29,9 +29,9 @@ services:
       PORT: ${PORT:-4000}
       DB_HOST: db
       DB_PORT: 3306
-      DB_NAME: ${DB_NAME:-wiremit_transfers}
-      DB_USER: ${DB_USER:-wiremit_user}
-      DB_PASSWORD: ${DB_PASSWORD:-wiremit_dev_pass}
+      DB_NAME: ${DB_NAME:-transmit_transfers}
+      DB_USER: ${DB_USER:-transmit_user}
+      DB_PASSWORD: ${DB_PASSWORD:-transmit_dev_pass}
       CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:3000}
     ports:
       - "${PORT:-4000}:4000"

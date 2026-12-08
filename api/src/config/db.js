@@ -3,8 +3,8 @@ const mysql = require('mysql2/promise');
 const pool = mysql.createPool({
   host: process.env.DB_HOST || 'localhost',
   port: Number(process.env.DB_PORT || 3306),
-  database: process.env.DB_NAME || 'wiremit_transfers',
-  user: process.env.DB_USER || 'wiremit_user',
+  database: process.env.DB_NAME || 'transmit_transfers',
+  user: process.env.DB_USER || 'transmit_user',
   password: process.env.DB_PASSWORD || '',
   waitForConnections: true,
   connectionLimit: 10,

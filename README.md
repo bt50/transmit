@@ -1,6 +1,6 @@
-# Wiremit Transfers Service (v1)
+# Transmit Transfers Service (v1)
 
-First version of Wiremit's USD transfers service built with **ReactJS**, **Node.js (Express)**, and **MySQL 8.0**.
+First version of Transmit's USD transfers service built with **ReactJS**, **Node.js (Express)**, and **MySQL 8.0**.
 
 ---
 
@@ -25,7 +25,7 @@ I focused primarily on **Backend + Full-Stack Integration** (with a clean ReactJ
 ## Project Structure
 
 ```text
-wiremit-transfers/
+transmit-transfers/
 ├── schema.sql                 # MySQL 8.0 tables, constraints, and sample data
 ├── queries.sql                # Task 1 reporting queries (a, b, c)
 ├── docker-compose.yml         # Starts MySQL, Express API, and React UI together
@@ -64,8 +64,8 @@ docker compose up --build
 
 1. Create a MySQL 8.0 database and load `schema.sql`:
    ```bash
-   mysql -u root -p -e "CREATE DATABASE IF NOT EXISTS wiremit_transfers;"
-   mysql -u root -p wiremit_transfers < schema.sql
+   mysql -u root -p -e "CREATE DATABASE IF NOT EXISTS transmit_transfers;"
+   mysql -u root -p transmit_transfers < schema.sql
    ```
 2. Configure environment variables:
    ```bash
@@ -103,11 +103,11 @@ npm test
 
 With Docker running:
 ```bash
-docker compose exec -T db mysql -u root -p"$MYSQL_ROOT_PASSWORD" wiremit_transfers < queries.sql
+docker compose exec -T db mysql -u root -p"$MYSQL_ROOT_PASSWORD" transmit_transfers < queries.sql
 ```
 Or directly against local MySQL:
 ```bash
-mysql -u wiremit_user -p wiremit_transfers < queries.sql
+mysql -u transmit_user -p transmit_transfers < queries.sql
 ```
 
 ---

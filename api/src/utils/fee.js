@@ -15,7 +15,7 @@ function roundToCents(value) {
 }
 
 /**
- * Calculates the Wiremit transfer fee in USD:
+ * Calculates the Transmit transfer fee in USD:
  * 3% of the transfer amount, with a minimum fee of USD 2.00.
  * Valid amounts must be between USD 10.00 and USD 1,000.00 inclusive.
  *

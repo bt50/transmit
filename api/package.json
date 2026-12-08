@@ -1,7 +1,7 @@
 {
-  "name": "wiremit-transfers-api",
+  "name": "transmit-transfers-api",
   "version": "1.0.0",
-  "description": "Wiremit USD Transfers Service API (Node.js + Express + MySQL)",
+  "description": "Transmit USD Transfers Service API (Node.js + Express + MySQL)",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",

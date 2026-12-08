@@ -1,4 +1,4 @@
--- Wiremit Transfers Service - MySQL 8.0 Schema & Sample Data
+-- Transmit Transfers Service - MySQL 8.0 Schema & Sample Data
 -- Task 1: Database (customers, recipients, transfers)
 
 DROP TABLE IF EXISTS transfers;

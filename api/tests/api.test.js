@@ -8,7 +8,7 @@ jest.mock('../src/config/db', () => ({
 const db = require('../src/config/db');
 const app = require('../src/app');
 
-describe('Wiremit Transfers API (Task 3)', () => {
+describe('Transmit Transfers API (Task 3)', () => {
   beforeEach(() => {
     jest.clearAllMocks();
   });

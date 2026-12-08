@@ -43,7 +43,7 @@ jobs:
         image: mysql:8.0
         env:
           MYSQL_ROOT_PASSWORD: ci_root_password
-          MYSQL_DATABASE: wiremit_transfers
+          MYSQL_DATABASE: transmit_transfers
         ports:
           - 3306:3306
         options: >-
@@ -55,5 +55,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Load schema and run reporting queries
         run: |
-          mysql -h 127.0.0.1 -u root -pci_root_password wiremit_transfers < schema.sql
-          mysql -h 127.0.0.1 -u root -pci_root_password wiremit_transfers < queries.sql
+          mysql -h 127.0.0.1 -u root -pci_root_password transmit_transfers < schema.sql
+          mysql -h 127.0.0.1 -u root -pci_root_password transmit_transfers < queries.sql

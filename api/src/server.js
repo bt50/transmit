@@ -10,7 +10,7 @@ const { pool } = require('./config/db');
 const PORT = Number(process.env.PORT || 4000);
 
 const server = app.listen(PORT, () => {
-  console.log(`Wiremit Transfers API listening on port ${PORT}`);
+  console.log(`Transmit Transfers API listening on port ${PORT}`);
 });
 
 function shutdown() {
